@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>test-website</title>
+</head>
+
+<style>
+
+	body {
+
+		background-color: rgb(50, 50, 55);
+
+	}
+
+	p {
+
+		font-family: Arial;
+		text-align: center;
+		margin: 0px;
+		color: white;
+
+	}
+
+	.title {
+
+		font-size: 100px;
+		font-weight: bold;
+		margin-bottom: 100px;
+		margin-top: 125px;
+
+	}
+
+	.website-text {
+
+		background: linear-gradient(to right, rgb(255, 255, 255), rgb(255, 115, 0)); 
+		color: transparent;
+		-webkit-background-clip: text;
+		background-clip: text;
+
+	}
+
+	.main-text-parent {
+
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+	}
+
+	.main-text {
+
+		margin-bottom: 100px;
+		line-height: 40px;
+		width: 600px;
+		font-size: 30px;
+
+	}
+
+	.container-1 {
+
+		text-align: center;
+		margin-bottom: 250px;
+
+	}
+
+	.see-more {
+
+		display: inline;
+		background-color: darkorange;
+		color: white;
+		text-decoration: none;
+		font-size: 30px;
+		font-family: Arial;
+		font-weight: bold;
+		padding-top: 20px;
+		padding-bottom: 20px;
+		padding-right: 50px;
+		padding-left: 50px;
+		border-radius: 40px;
+		transition: 0.15s ease;
+
+	}
+
+	.see-more:hover {
+
+		cursor: pointer;
+		background-color: transparent;
+		box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.3);
+		color: darkorange;
+		border: 1px solid darkorange;
+
+
+	}
+
+	.author {
+
+		font-weight: bold;
+		font-size: 20px;
+		color: rgb(255, 255, 255, 0.5);
+
+	}
+
+	.fishy-text {
+
+		color: rgba(0, 217, 255, 0.5);
+		transition: 0.5s ease;
+
+	}
+
+	.fishy-text:hover {
+
+		color: rgba(0, 217, 255, 1);
+		text-shadow: 0px 0px 2px rgb(53, 255, 255) ;
+		cursor: pointer;
+
+	}
+
+</style>
+
+<body>
+    
+	<p class="title">
+
+		My <span class="website-text">Website</span>
+
+	</p>
+
+	<div class="main-text-parent">
+		<p class="main-text">
+
+			Welcome to my AWESOME website! Make sure to look at all the handy dandy features of my beautiful creation.
+
+		</p>
+	</div>
+
+	<div class="container-1">
+		<a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DdQw4w9WgXcQ&ved=2ahUKEwi_rbOFqJOQAxXFQ0EAHYdFLEMQtwJ6BAgOEAI&usg=AOvVaw0aHtehaphMhOCAkCydRLZU" class="see-more">
+
+			See More
+
+		</a>
+	</div>
+	
+	<p class="author">
+
+		Created by <span class="fishy-text">Fishy</span>
+		
+	</p>
+
+</body>
+</html>
